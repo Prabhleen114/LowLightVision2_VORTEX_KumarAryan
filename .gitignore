@@ -1,0 +1,5 @@
+vnev/
+env/
+.vnev/
+__pycache__/
+dataset_video/
